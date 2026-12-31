@@ -18,18 +18,16 @@
 
 ## 界面展示
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="docs/images/界面展示-浅色模式.jpg" width="360" alt="浅色模式界面展示" /><br />
-      <sub>浅色模式界面展示</sub>
-    </td>
-    <td align="center">
-      <img src="docs/images/界面展示-深色模式.jpg" width="360" alt="深色模式界面展示" /><br />
-      <sub>深色模式界面展示</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/images/界面展示-浅色模式.jpg" width="100%" alt="浅色模式界面展示" /><br />
+  <sub>浅色模式界面展示</sub>
+</p>
+
+<p align="center">
+  <img src="docs/images/界面展示-深色模式.jpg" width="100%" alt="深色模式界面展示" /><br />
+  <sub>深色模式界面展示</sub>
+</p>
+
 
 
 </p>
