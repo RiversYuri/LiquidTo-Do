@@ -1,0 +1,16 @@
+{
+  "name": "liquid-todo",
+  "version": "3.3.6",
+  "private": true,
+  "description": "Offline-first Android to-do app with a local Room database and an HTML interface.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/ui.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "devDependencies": {
+    "linkedom": "0.18.14"
+  }
+}

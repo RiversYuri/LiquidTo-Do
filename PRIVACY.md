@@ -1,8 +1,9 @@
 # 隐私政策 / Privacy Policy
 
-**生效日期 / Effective date：** 2026-10-30  
-**最后更新 / Last updated：** 2026-11-01  
+**生效日期 / Effective date：** 2026-12-31  
+**最后更新 / Last updated：** 2026-12-31  
 **适用应用 / App：** 流光待办 / Liquid Todo（`com.liquidtodo.app`）  
+**当前版本 / Current version：** 3.3.6（versionCode 22）  
 **开发者 / Developer：** Rivers Yuri
 
 ---
@@ -27,21 +28,27 @@
 
 **中文：** 应用在本机保存以下内容，用于提供待办功能：
 
-- 待办标题、备注、优先级、紧急程度、截止日期和完成状态；
+- 待办标题、备注、优先级、紧急程度、截止日期与具体时间（可选）和完成状态；
 - 标签名称、颜色及待办关联；
-- 外观、语言、触感、低功耗等设置；
-- 加密备份所需的文件信息由你选择的位置管理。
+- 外观、语言、矩阵显示开关、震动触感开关、触感强度、导航栏震动等设置；
+- 你在矩阵页写给自己的一句话、已完成任务保留天数，以及上次备份的时间与文件大小；
+- 加密备份文件本身保存在你通过系统文件选择器选择的位置，由你自行管理。
 
-待办与标签保存在本机 Room 数据库，轻量设置保存在 SharedPreferences。
+应用关闭了 Android 系统自动备份与设备间迁移，以上数据默认不会进入系统云备份或换机迁移。如需换机，请使用应用内加密备份并自行保管文件。
+
+待办与标签保存在本机 Room 数据库，轻量设置保存在 SharedPreferences。旧版状态仅在成功迁移后删除。
 
 **English:** The app stores the following on your device to provide its task features:
 
-- Task titles, notes, priority, urgency, due dates, and completion state;
+- Task titles, notes, priority, urgency, due dates with optional times, and completion state;
 - Tag names, colors, and task associations;
-- Appearance, language, haptic, low-power, and related settings;
-- The location of encrypted backup files, which you choose and manage.
+- Appearance, language, matrix visibility, haptic enabled/strength, navigation haptics, and related settings;
+- The private line you write to yourself on the matrix page, the completed-task retention period, and the time and size of your last backup;
+- The encrypted backup file itself is saved where you choose through the system file picker and is managed by you.
 
-Tasks and tags are stored in the local Room database; lightweight settings are stored in SharedPreferences.
+Android Auto Backup and device-to-device transfer are disabled, so by default this data is not included in system cloud backups or phone migration. To move to a new device, use an encrypted backup exported from the app and keep the file under your control.
+
+Tasks and tags are stored in the local Room database; lightweight settings are stored in SharedPreferences. Legacy state is deleted only after a successful migration.
 
 ---
 
@@ -71,9 +78,9 @@ Tasks and tags are stored in the local Room database; lightweight settings are s
 
 ## 7. 保留与删除 / Retention and Deletion
 
-**中文：** 本地数据会一直保留，直到你在应用内删除、清除应用数据或卸载应用。开发者不保留服务器端副本，因此无法代为恢复已删除的数据。你导出的加密备份由你自行保管和删除。
+**中文：** 本地数据会一直保留，直到你在应用内删除、清除应用数据或卸载应用。若你设置了已完成任务保留期，超出期限的完成记录会在应用启动、回到前台或更改设置时自动清理；进行中的待办和标签不受影响。默认保留期为永久。开发者不保留服务器端副本，因此无法代为恢复已删除的数据。你导出的加密备份由你自行保管和删除。
 
-**English:** Local data remains until you delete it in the app, clear app data, or uninstall the app. The developer keeps no server-side copy and therefore cannot restore deleted data on your behalf. Encrypted backups you export are controlled and deleted by you.
+**English:** Local data remains until you delete it in the app, clear app data, or uninstall the app. If you set a completed-task retention period, completed records older than that period are removed automatically when the app starts, returns to the foreground, or the setting changes; active tasks and tags are not affected. The default is to keep them forever. The developer keeps no server-side copy and therefore cannot restore deleted data on your behalf. Encrypted backups you export are controlled and deleted by you.
 
 ---
 

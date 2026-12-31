@@ -1,7 +1,8 @@
 # 安全政策 / Security Policy
 
 **项目 / Project：** 流光待办 / Liquid Todo  
-**当前版本 / Current version：** 3.2.6（versionCode 14）  
+**当前版本 / Current version：** 3.3.6（versionCode 22）  
+**最后更新 / Last updated：** 2026-12-31  
 **开发者 / Developer：** Rivers Yuri  
 **联系 / Contact：** flicks.meek.3y@icloud.com
 
@@ -15,8 +16,8 @@
 
 | 版本 / Version | 支持 / Supported |
 |---|---|
-| 3.2.6 (versionCode 14) | ✅ |
-| 3.2.4 及更早 / and earlier | ❌ |
+| 3.3.6 (versionCode 22) | ✅ |
+| 3.3.5 (versionCode 21) 及更早 / and earlier | ❌ |
 
 ---
 
@@ -56,18 +57,22 @@ Please do not disclose an unfixed issue publicly or include real user data. For 
 
 - **离线优先**：不申请 INTERNET 权限，不连接开发者服务器；
 - **最小权限**：仅申请 VIBRATE；
-- **本地存储**：待办与标签保存在本机 Room 数据库，设置保存在 SharedPreferences；
-- **加密备份**：AES-256-GCM，PBKDF2-HMAC-SHA256 派生密钥，备份密码不保存；
+- **本地存储**：待办与标签保存在本机 Room 数据库，设置保存在 SharedPreferences；系统自动备份与设备间迁移关闭；
+- **加密备份**：AES-256-GCM，PBKDF2-HMAC-SHA256 派生密钥，备份密码不保存，解密拒绝认证失败或带有多余尾随数据的文件；
 - **文件访问**：通过系统文件选择器（SAF）读写备份，不申请存储权限；
+- **界面隔离**：WebView 只加载随包页面，关闭文件系统访问与网络加载，导航限定精确的本地地址并启用内容安全策略；
+- **发布流程**：签名密钥不进入仓库，缺少发布签名配置时构建直接失败；发布构建启用资源与代码压缩和 Lint 门禁；
 - **无账号、无广告、无分析 SDK**。
 
 **English:**
 
 - **Offline-first**: no INTERNET permission and no developer-operated server;
 - **Least privilege**: only the VIBRATE permission;
-- **Local storage**: tasks and tags in the local Room database; settings in SharedPreferences;
-- **Encrypted backups**: AES-256-GCM with PBKDF2-HMAC-SHA256 key derivation; the backup password is never stored;
+- **Local storage**: tasks and tags in the local Room database; settings in SharedPreferences; Android Auto Backup and device-to-device transfer are disabled;
+- **Encrypted backups**: AES-256-GCM with PBKDF2-HMAC-SHA256 key derivation; the backup password is never stored, and decryption rejects failed authentication or trailing data;
 - **File access**: backups are read and written through the system file picker (SAF), with no storage permission;
+- **UI isolation**: the WebView loads only bundled pages, with filesystem access and network loads disabled, an exact local navigation allowlist, and a Content Security Policy;
+- **Release process**: signing keys are kept out of the repository and a missing release signing configuration fails the build; release builds enable resource and code shrinking plus Lint gates;
 - **No accounts, ads, or analytics SDKs**.
 
 ---
