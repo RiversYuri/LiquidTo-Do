@@ -189,6 +189,6 @@ app/src/main/
 </p>
 
 <div align="center" style="font-size: 12px; color: #999;">
-© Rivers Yuri 2026 All rights reserved.
+© Rivers Yuri 2027 All rights reserved.
 </div>
 
