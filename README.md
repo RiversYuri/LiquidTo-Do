@@ -14,22 +14,24 @@
 ## 📦 现在就免费拥有 Liquid Todo3.0
 👉 [前往 Releases 下载 最新免费正式版APK](https://github.com/RiversYuri/LiquidTo-Do/releases/latest)
 
-# 界面一览
-
-<p align="center">
-  <img src="docs/images/showcase-light.jpg" alt="流光待办浅色主题：首页、编辑待办、统计与设置" width="100%">
 </p>
 
-<p align="center">
-  <sub>浅色主题：首页、编辑待办、统计与设置</sub>
-</p>
+## 界面展示
 
-<p align="center">
-  <img src="docs/images/showcase-dark.jpg" alt="流光待办深色主题：启动页、矩阵、标签与设置" width="100%">
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="docs/images/界面展示-浅色模式.jpg" width="360" alt="浅色模式界面展示" /><br />
+      <sub>浅色模式界面展示</sub>
+    </td>
+    <td align="center">
+      <img src="docs/images/界面展示-深色模式.jpg" width="360" alt="深色模式界面展示" /><br />
+      <sub>深色模式界面展示</sub>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <sub>深色主题：启动页、矩阵、标签与设置</sub>
+
 </p>
 
 ## 版本
@@ -92,6 +94,9 @@
 - 备份，由你全权守护。  
 备份文件采用 **AES‑256‑GCM** 加密，密码只有你知道。  
 我们不申请存储权限。恢复时，只需通过系统文件选择器选择即可——简单、安全、透明。
+
+## 隐私保护
+![隐私保护宣传图](docs/images/隐私保护宣传图.jpg)
 
 ## 🗂️ 数据模型
 
