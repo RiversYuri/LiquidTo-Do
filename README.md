@@ -14,26 +14,31 @@
 ## 📦 现在就免费拥有 Liquid Todo3.0
 👉 [前往 Releases 下载 最新免费正式版APK](https://github.com/RiversYuri/LiquidTo-Do/releases/latest)
 
+# 界面一览
 
-当前正式版本：**3.2.6**
-
-更新日志：[CHANGELOG.md](CHANGELOG.md)
 <p align="center">
-  <img src="docs/images/产品核心功能宣传图.png" alt="产品核心功能宣传图 width="100%">
- 让每一次待办，都轻盈发光。
+  <img src="docs/images/showcase-light.jpg" alt="流光待办浅色主题：首页、编辑待办、统计与设置" width="100%">
 </p>
 
 <p align="center">
-  <img src="docs/images/软件界面展示.jpg" alt="Liquid Todo — Focus, softly." width="100%">
- 先做重要的，再做紧急的。
+  <sub>浅色主题：首页、编辑待办、统计与设置</sub>
 </p>
 
 <p align="center">
-  <img src="docs/images/隐私保护宣传图.jpg" alt="保护你的隐私" width="100%">
+  <img src="docs/images/showcase-dark.jpg" alt="流光待办深色主题：启动页、矩阵、标签与设置" width="100%">
 </p>
-<p align="center"> 
-  连网都不需要，何况窥探。
+
+<p align="center">
+  <sub>深色主题：启动页、矩阵、标签与设置</sub>
 </p>
+
+## 版本
+- **更新记录：** [CHANGELOG.md](CHANGELOG.md)。
+## 3.3.6 修复重点
+
+- **启动交接与品牌图标：** 移除 Android 12 及以上系统 Splash 的勾形图标和紫色图标底色，只保留启动背景，避免系统大号图标与品牌开屏同时出现造成重叠。截图中的紫色矩形和巨大勾形不再出现；启动层唯一显示的图标替换为指定的规范品牌应用图标，包含蓝紫圆角渐变、玻璃圆盘、粗勾形与星芒。桌面自适应图标、各密度图标、关于页图标与网页预览开屏同步统一到同一图标。
+- **原生开屏动画：** 最短展示计时、开屏内容入场和深色流星改为在首帧实际绘制后启动，避免慢冷启动时动画已在系统 Splash 后面播放完毕；开屏内容增加短促的淡入上移。
+- **首屏绘制与深色系统栏：** 网页等待两次绘制后再通知原生显示页面；深色系统下的启动窗口从一开始就使用浅色状态栏与导航栏图标。
 
 ## ✨ 认识一下全新的 Liquid Todo3.0
 
